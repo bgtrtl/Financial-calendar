@@ -46,22 +46,22 @@
  "AMZN|2026|Q4": {
   "date": "2027-02-03",
   "epsActual": null,
-  "epsEstimate": 2.4417,
+  "epsEstimate": 2.4379,
   "hour": "amc",
   "quarter": 4,
   "revenueActual": null,
-  "revenueEstimate": 249932902925,
+  "revenueEstimate": 249936043760,
   "symbol": "AMZN",
   "year": 2026
  },
  "AMZN|2027|Q1": {
   "date": "2027-04-27",
   "epsActual": null,
-  "epsEstimate": 2.3458,
+  "epsEstimate": 2.343,
   "hour": "",
   "quarter": 1,
   "revenueActual": null,
-  "revenueEstimate": 214117000957,
+  "revenueEstimate": 214089354510,
   "symbol": "AMZN",
   "year": 2027
  },
@@ -79,22 +79,22 @@
  "GOOGL|2026|Q4": {
   "date": "2027-02-02",
   "epsActual": null,
-  "epsEstimate": 3.2368,
+  "epsEstimate": 3.2349,
   "hour": "amc",
   "quarter": 4,
   "revenueActual": null,
-  "revenueEstimate": 146465407389,
+  "revenueEstimate": 146432946094,
   "symbol": "GOOGL",
   "year": 2026
  },
  "GOOGL|2027|Q1": {
   "date": "2027-04-27",
   "epsActual": null,
-  "epsEstimate": 3.4246,
+  "epsEstimate": 3.4151,
   "hour": "",
   "quarter": 1,
   "revenueActual": null,
-  "revenueEstimate": 144699235026,
+  "revenueEstimate": 144810556808,
   "symbol": "GOOGL",
   "year": 2027
  },
@@ -112,22 +112,22 @@
  "JPM|2026|Q4": {
   "date": "2027-01-14",
   "epsActual": null,
-  "epsEstimate": 5.873,
+  "epsEstimate": 5.8682,
   "hour": "amc",
   "quarter": 4,
   "revenueActual": null,
-  "revenueEstimate": 51738039668,
+  "revenueEstimate": 51733952269,
   "symbol": "JPM",
   "year": 2026
  },
  "JPM|2027|Q1": {
   "date": "2027-04-13",
   "epsActual": null,
-  "epsEstimate": 6.3145,
+  "epsEstimate": 6.3352,
   "hour": "",
   "quarter": 1,
   "revenueActual": null,
-  "revenueEstimate": 54321634263,
+  "revenueEstimate": 54392479733,
   "symbol": "JPM",
   "year": 2027
  },
@@ -145,22 +145,22 @@
  "META|2026|Q4": {
   "date": "2027-01-26",
   "epsActual": null,
-  "epsEstimate": 8.5385,
+  "epsEstimate": 8.5354,
   "hour": "amc",
   "quarter": 4,
   "revenueActual": null,
-  "revenueEstimate": 76725263277,
+  "revenueEstimate": 76720195794,
   "symbol": "META",
   "year": 2026
  },
  "META|2027|Q1": {
   "date": "2027-04-27",
   "epsActual": null,
-  "epsEstimate": 7.5535,
+  "epsEstimate": 7.5318,
   "hour": "",
   "quarter": 1,
   "revenueActual": null,
-  "revenueEstimate": 70039125210,
+  "revenueEstimate": 70035078523,
   "symbol": "META",
   "year": 2027
  },
@@ -178,22 +178,22 @@
  "MSFT|2027|Q2": {
   "date": "2027-01-26",
   "epsActual": null,
-  "epsEstimate": 4.9671,
+  "epsEstimate": 4.9658,
   "hour": "",
   "quarter": 2,
   "revenueActual": null,
-  "revenueEstimate": 98627051556,
+  "revenueEstimate": 98602387017,
   "symbol": "MSFT",
   "year": 2027
  },
  "MSFT|2027|Q3": {
   "date": "2027-04-27",
   "epsActual": null,
-  "epsEstimate": 5.055,
+  "epsEstimate": 5.0552,
   "hour": "",
   "quarter": 3,
   "revenueActual": null,
-  "revenueEstimate": 101354579547,
+  "revenueEstimate": 101341758534,
   "symbol": "MSFT",
   "year": 2027
  },
@@ -211,7 +211,7 @@
  "NVDA|2027|Q4": {
   "date": "2027-02-23",
   "epsActual": null,
-  "epsEstimate": 2.9286,
+  "epsEstimate": 2.9258,
   "hour": "amc",
   "quarter": 4,
   "revenueActual": null,
@@ -222,11 +222,11 @@
  "NVDA|2028|Q1": {
   "date": "2027-05-18",
   "epsActual": null,
-  "epsEstimate": 3.372,
+  "epsEstimate": 3.3764,
   "hour": "",
   "quarter": 1,
   "revenueActual": null,
-  "revenueEstimate": 150939881152,
+  "revenueEstimate": 150893359238,
   "symbol": "NVDA",
   "year": 2028
  }
